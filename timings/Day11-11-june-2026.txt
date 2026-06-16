@@ -1,0 +1,14 @@
+
+2.5 Hours - online session in the morning
+1 Hour - Aws services
+1 Hour - Git 
+1 Hour - Ec2
+1 Hour - Docker
+1 Hour - Kubernetes
+
+Tomorrow's Taks
+
+Will learn Kubernetes
+Advance Aws Services
+Advance Docker Services
+how to conncet kubernetes with instance
