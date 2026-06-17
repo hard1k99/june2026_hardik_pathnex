@@ -1,0 +1,12 @@
+4 Hour - online session in the morning
+1 Hour - Kubernetes
+1 Hour - advance docker
+1 Hour - advance git
+1 Hour - ec2 with eks
+
+
+Tomorrow's Task
+will learn kubernets [helm, real deployment]
+advance docker
+advance git 
+advance aws

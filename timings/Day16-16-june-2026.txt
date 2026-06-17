@@ -1,0 +1,12 @@
+3 Hours - onlie session in the morning
+1 Hour - Helm kubernetes
+1 Hour - advance docker services
+1 Hour - git and aws services
+
+
+Tomorrow's Task
+
+will learn Grafana and prometheus
+Advance Eks service
+advance docker service
+git and aws service

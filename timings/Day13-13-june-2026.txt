@@ -1,0 +1,13 @@
+3 Hour - online session in the morning
+1 Hour - kubernetes
+1 Hour - aws
+1 Hour - docker
+1 Hour - git
+1 Hour - ec2 connect with eks
+
+
+Tomorrow's Task
+will learn kubernetes
+advance docker
+advance git 
+advance aws services
